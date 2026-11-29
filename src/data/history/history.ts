@@ -1,0 +1,54 @@
+import type { HistoryPageData } from "./types";
+
+export const historyData: HistoryPageData = {
+  hero: {
+    title: "Історія, що триває понад вісімдесят років",
+    subtitle: "Понад 80 років молитви, віри та служіння українській громаді.",
+    image: "/images/history/history-hero.webp",
+    alt: "Історія української православної парафії",
+    buttonText: "Дізнатися більше",
+    buttonHref: "#introduction",
+  },
+
+  introduction: {
+    title: "1945 — Далеко від дому",
+    text: "Після завершення Другої світової війни, у 1945 році, сотні тисяч українців, які, побоюючись переслідувань радянської влади, не могли повернутися на Батьківщину, опинилися на території окупованої Німеччини.",
+    background: "/images/history/map-europe.png",
+    dateSvg: "/icons/sprite.svg#icon-1945",
+  },
+
+  spiritualHome: {
+    title: "1945 — Новий духовний дім",
+    topOrnament: "/icons/sprite.svg#icon-ornament-top",
+    paragraphs: [
+      "У 1945 році колишній пороховий склад було передано українській православній громаді. Так розпочалася історія найстарішого українського православного храму в Німеччині.",
+    ],
+    bottomOrnament: "/icons/sprite.svg#icon-ornament-bottom",
+    image: "/images/history/history-hero.webp",
+    alt: "Історична фотографія храму",
+  },
+
+  firstQuote: {
+    text: "Стійте у вірі, будьте мужні, будьте сильні.",
+    source: "1 Кор. 16:13",
+  },
+
+  motherOfGod: {
+    headingOrnament: "/icons/sprite.svg#icon-ornament",
+    title: "Перша Божественна літургія",
+    date: "14 жовтня 1945",
+    dateSvg: "/icons/sprite.svg#icon-141045",
+    image: "/images/history/mother-of-god.png",
+    alt: "Покрова Пресвятої Богородиці",
+    topOrnament: "/icons/sprite.svg#icon-ornament-top",
+    paragraphs: [
+      "Перше богослужіння відбулося у день свята Покрови Пресвятої Богородиці. Саме на честь цього великого свята новостворена парафія отримала свою назву.",
+    ],
+    bottomOrnament: "/icons/sprite.svg#icon-ornament-bottom",
+  },
+
+  secondQuote: {
+    text: "Під покровом крил Твоїх знайду я захист.",
+    source: "Пс. 16:8",
+  },
+};

@@ -6,9 +6,6 @@ import Container from "@/components/common/Container/Container";
 import Section from "@/components/common/Section/Section";
 import Button from "@/components/common/Button/Button";
 
-import ServiceCard from "./ServiceCard";
-import ScheduleModal from "./ScheduleModal";
-
 import styles from "./Schedule.module.css";
 
 function getNextWeekday(currentDate: Date, targetDay: number) {
@@ -35,21 +32,7 @@ function getCurrentMonth() {
 
 const currentMonth = getCurrentMonth();
 
-function formatDate(date: Date) {
-  return new Intl.DateTimeFormat("uk-UA", {
-    day: "numeric",
-    month: "long",
-  }).format(date);
-}
-
 export default function Schedule() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const today = new Date();
-
-  const saturdayDate = formatDate(getNextWeekday(today, 6));
-
-  const sundayDate = formatDate(getNextWeekday(today, 0));
-
   return (
     <>
       <Section id="schedule" className={styles.schedule}>
@@ -78,49 +61,20 @@ export default function Schedule() {
               Щиросердечно запрошуємо Bac на Богослужіння в нашому Храмі
             </p>
 
-            <div className={styles.cards}>
-              <ServiceCard
-                day="Субота"
-                date={saturdayDate}
-                icon="/icons/sprite.svg#icon-moon"
-                services={[
-                  {
-                    time: "18:00",
-                    title: "Всенічне бдіння",
-                  },
-                ]}
-              />
-
-              <ServiceCard
-                day="Неділя"
-                date={sundayDate}
-                icon="/icons/sprite.svg#icon-sun"
-                services={[
-                  {
-                    time: "08:30",
-                    title: "Сповідь",
-                  },
-                  {
-                    time: "09:00",
-                    title: "Божественна Літургія",
-                  },
-                ]}
-              />
-            </div>
-
-            <Button onClick={() => setIsModalOpen(true)}>
-              Переглянути розклад на {currentMonth}{" "}
+            <Button
+              onClick={() =>
+                window.open(
+                  "/documents/schedule.pdf",
+                  "_blank",
+                  "noopener,noreferrer",
+                )
+              }
+            >
+              Переглянути розклад на {currentMonth}
             </Button>
           </div>
         </Container>
       </Section>
-
-      <ScheduleModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-        file="/documents/schedule.pdf"
-        type="pdf"
-      />
     </>
   );
 }

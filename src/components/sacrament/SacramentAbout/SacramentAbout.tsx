@@ -5,8 +5,12 @@ import styles from "../sacrament.module.css";
 
 type SacramentAboutProps = {
   data: {
-    title: string;
-    text: string;
+    title?: string;
+    text?: string;
+    cards?: {
+      title?: string;
+      text: string;
+    }[];
   };
 };
 

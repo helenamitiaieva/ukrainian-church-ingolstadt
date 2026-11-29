@@ -1,3 +1,5 @@
+import { HeroProps } from "@/types/hero";
+
 export type SacramentFeature = {
   icon: string;
   title: string;
@@ -67,20 +69,17 @@ export type SacramentParagraphSection = {
 };
 
 export type SacramentPageData = {
-  hero: {
-    title: string;
-    subtitle: string;
-    image: string;
-    alt: string;
-    buttonText: string;
-    buttonHref: string;
-  };
+  hero: HeroProps;
 
   features: SacramentFeature[];
 
   about: {
-    title: string;
-    text: string;
+    title?: string;
+    text?: string;
+    cards?: {
+      title?: string;
+      text: string;
+    }[];
   };
 
   firstQuote: SacramentQuote;

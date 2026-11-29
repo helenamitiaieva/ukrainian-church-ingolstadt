@@ -1,21 +1,19 @@
-import Container from "@/components/common/Container/Container";
-import styles from "./page.module.css";
+import Hero from "@/components/common/Hero/Hero";
+import HistoryIntroduction from "@/components/history/HistoryIntroduction/HistoryIntroduction";
+import { historyData } from "@/data/history/history";
+import HistoryTextSection from "@/components/history/HistoryTextSection/HistoryTextSection";
+import Quote from "@/components/common/Quote/Quote";
+import HistoryMotherOfGod from "@/components/history/HistoryMotherOfGod/HistoryMotherOfGod";
 
 export default function HistoryPage() {
   return (
-    <main className={styles.page}>
-      <Container>
-        <div className={styles.content}>
-          <span className={styles.label}>Історія парафії</span>
-
-          <h1 className={styles.title}>Цей розділ зараз у розробці</h1>
-
-          <p className={styles.text}>
-            Ми готуємо повну історію Свято-Покровської парафії — від заснування
-            громади до сьогодення. Незабаром вона з’явиться на цій сторінці.
-          </p>
-        </div>
-      </Container>
+    <main id="top">
+      <Hero {...historyData.hero} />
+      <HistoryIntroduction data={historyData.introduction} />
+      <HistoryTextSection data={historyData.spiritualHome} />
+      <Quote {...historyData.firstQuote} variant="history" />
+      <HistoryMotherOfGod data={historyData.motherOfGod} />
+      <Quote {...historyData.secondQuote} variant="history" />
     </main>
   );
 }

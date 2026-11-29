@@ -1,13 +1,6 @@
-export type HomeHeroData = {
-  title: string;
-  subtitle?: string;
-  image: string;
-  alt: string;
-  buttonText: string;
-  buttonHref: string;
-};
+import type { HeroProps } from "@/types/hero";
 
-export const homeHeroData: HomeHeroData = {
+export const homeHeroData: HeroProps = {
   title: "Українська Православна Церква м.Інгольштадт",
   image: "/images/home/hero.webp",
   alt: "Свято-Покровська церква в Інгольштадті",

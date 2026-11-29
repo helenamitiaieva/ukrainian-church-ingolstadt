@@ -5,14 +5,7 @@ import Container from "@/components/common/Container/Container";
 
 import styles from "./Hero.module.css";
 
-type HeroProps = {
-  title: string;
-  subtitle?: string;
-  image: string;
-  alt: string;
-  buttonText: string;
-  buttonHref: string;
-};
+import type { HeroProps } from "@/types/hero";
 
 export default function Hero({
   title,
@@ -24,17 +17,20 @@ export default function Hero({
 }: HeroProps) {
   return (
     <section className={styles.hero}>
-      <Image
-        src={image}
-        alt={alt}
-        fill
-        priority
-        sizes="100vw"
-        className={styles.image}
-      />
+      {image && (
+        <>
+          <Image
+            src={image}
+            alt={alt ?? ""}
+            fill
+            priority
+            sizes="100vw"
+            className={styles.image}
+          />
 
-      <div className={styles.overlay} aria-hidden="true" />
-
+          <div className={styles.overlay} aria-hidden="true" />
+        </>
+      )}
       <Container>
         <div className={styles.content}>
           <h1 className={styles.title}>{title}</h1>

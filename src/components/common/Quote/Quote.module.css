@@ -35,5 +35,52 @@
   margin-top: 10px;
   font-size: 18px;
   font-style: normal;
-  color: var(--color-gold-light);
+  color: var(--color-gold);
+}
+
+@media screen and (min-width: 768px) {
+  .quote {
+    padding: 80px 24px;
+  }
+
+  .text {
+    max-width: 550px;
+    font-size: 20px;
+  }
+
+  .source {
+    font-size: 20px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .quote {
+    padding: 100px 40px;
+  }
+
+  .text {
+    max-width: 750px;
+    font-size: 24px;
+  }
+
+  .source {
+    font-size: 24px;
+  }
+}
+
+.history {
+  background-color: #f4ebd8;
+}
+
+.history .text {
+  color: #171f3a;
+}
+
+.history .source {
+  color: #996c1e;
+}
+
+.history .decor,
+.history .line {
+  color: #996c1e;
 }
