@@ -34,4 +34,26 @@ export type HistoryPageData = {
   motherOfGod: HistoryTextSectionData;
 
   secondQuote: HistoryQuote;
+
+  thirdQuote: HistoryQuote;
+};
+
+export type PriestData = {
+  name: string;
+  years: string;
+  text: string;
+  image?: string;
+};
+
+export type PriestsSectionData = {
+  title: string;
+  ornament: string;
+  items: PriestData[];
+};
+
+export type ChurchWardensData = {
+  title: string;
+  subtitle: string;
+  ornament: string;
+  items: PriestData[];
 };

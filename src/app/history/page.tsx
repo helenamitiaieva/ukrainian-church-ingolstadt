@@ -4,6 +4,10 @@ import { historyData } from "@/data/history/history";
 import HistoryTextSection from "@/components/history/HistoryTextSection/HistoryTextSection";
 import Quote from "@/components/common/Quote/Quote";
 import HistoryMotherOfGod from "@/components/history/HistoryMotherOfGod/HistoryMotherOfGod";
+import Priests from "@/components/history/Priests/Priests";
+import { priestsData } from "@/data/history/priests";
+import ChurchWardens from "@/components/history/ChurchWardens/ChurchWardens";
+import { wardensData } from "@/data/history/wardens";
 
 export default function HistoryPage() {
   return (
@@ -14,6 +18,9 @@ export default function HistoryPage() {
       <Quote {...historyData.firstQuote} variant="history" />
       <HistoryMotherOfGod data={historyData.motherOfGod} />
       <Quote {...historyData.secondQuote} variant="history" />
+      <Priests data={priestsData} />
+      <Quote {...historyData.thirdQuote} variant="history" />
+      <ChurchWardens data={wardensData} />
     </main>
   );
 }

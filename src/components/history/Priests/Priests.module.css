@@ -1,0 +1,221 @@
+.section {
+  background: #f4ebd8;
+  padding-block: 48px 56px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 100%;
+  margin-inline: auto;
+
+  gap: 20px;
+}
+
+.ornament {
+  display: block;
+
+  width: 260px;
+  max-width: 100%;
+  height: 60px;
+
+  color: #996c1e;
+}
+
+.title {
+  margin: 0;
+
+  font-family: var(--font-main);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 150%;
+
+  text-align: center;
+  text-transform: uppercase;
+
+  color: #996c1e;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+
+  width: 100%;
+  max-width: 320px;
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  break-inside: avoid;
+
+  margin-bottom: 20px;
+
+  gap: 10px;
+  padding: 14px;
+
+  background: #f4f0e2;
+
+  border: 1px solid #996c1e;
+  border-radius: 20px;
+
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.18);
+}
+
+.imageWrapper {
+  position: relative;
+
+  width: 100%;
+  aspect-ratio: 1.22;
+
+  border-radius: 16px 16px 0 0;
+  overflow: hidden;
+}
+
+.image {
+  object-fit: cover;
+  object-position: center top;
+}
+
+.name {
+  margin: 0;
+
+  font-family: var(--font-main);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.4;
+
+  text-align: center;
+  text-transform: uppercase;
+
+  color: #171f3a;
+}
+
+.years {
+  margin: 0;
+
+  font-family: var(--font-main);
+  font-size: 18px;
+  font-weight: 400;
+
+  color: #996c1e;
+}
+
+.text {
+  width: 100%;
+  margin: 0;
+
+  font-family: var(--font-main);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 150%;
+
+  text-align: justify;
+
+  color: #171f3a;
+}
+
+.card:not(:has(.imageWrapper)) {
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .section {
+    padding-block: 64px 80px;
+  }
+
+  .content {
+    gap: 28px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .ornament {
+    width: 340px;
+    height: 75px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 750px;
+    gap: 24px;
+  }
+
+  .card {
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .name {
+    font-size: 24px;
+  }
+
+  .years {
+    font-size: 20px;
+  }
+
+  .text {
+    font-size: 18px;
+  }
+
+  .card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc((100% - 24px) / 2);
+    justify-self: center;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .section {
+    padding-block: 80px 100px;
+  }
+
+  .content {
+    gap: 36px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .ornament {
+    width: 420px;
+    height: 90px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 1200px;
+    gap: 28px;
+  }
+
+  .card {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .name {
+    font-size: 26px;
+  }
+
+  .years {
+    font-size: 22px;
+  }
+
+  .text {
+    font-size: 20px;
+  }
+
+  .card:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: auto;
+    justify-self: stretch;
+  }
+}
