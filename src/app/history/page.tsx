@@ -10,6 +10,8 @@ import ChurchWardens from "@/components/history/ChurchWardens/ChurchWardens";
 import { wardensData } from "@/data/history/wardens";
 import Renovation from "@/components/history/Renovation/Renovation";
 import Consecration from "@/components/history/Consecration/Consecration";
+import HistorySignificance from "@/components/history/HistorySignificance/HistorySignificance";
+import ThroughTheYears from "@/components/history/ThroughTheYears/ThroughTheYears";
 
 export default function HistoryPage() {
   return (
@@ -25,6 +27,8 @@ export default function HistoryPage() {
       <ChurchWardens data={wardensData} />
       <Renovation data={historyData.renovation} />
       <Consecration data={historyData.consecration} />
+      <HistorySignificance data={historyData.significance} />
+      <ThroughTheYears />
     </main>
   );
 }

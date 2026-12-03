@@ -51,6 +51,13 @@ export type HistoryPageData = {
     dateSvg: string;
     text: string;
   };
+
+  significance: {
+    icon?: string;
+    value?: string;
+    title: string;
+    text: string;
+  }[];
 };
 
 export type PriestData = {

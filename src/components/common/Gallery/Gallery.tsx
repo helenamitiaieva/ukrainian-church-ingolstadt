@@ -21,9 +21,13 @@ export type GalleryImage = {
 
 type GalleryProps = {
   images: GalleryImage[];
+  showDescription?: boolean;
 };
 
-export default function Gallery({ images }: GalleryProps) {
+export default function Gallery({
+  images,
+  showDescription = false,
+}: GalleryProps) {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
 
   return (
@@ -87,6 +91,11 @@ export default function Gallery({ images }: GalleryProps) {
                   sizes="(max-width: 767px) 88vw, 75vw"
                   className={styles.image}
                 />
+                {showDescription && (
+                  <span className={styles.imageDescription}>
+                    {image.description}
+                  </span>
+                )}
               </div>
             </button>
           </SwiperSlide>

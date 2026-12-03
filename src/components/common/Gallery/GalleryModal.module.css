@@ -182,3 +182,36 @@
     aspect-ratio: 16 / 10;
   }
 }
+
+.imageDescription {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+
+  padding: 4px 12px;
+  border-radius: 30px;
+
+  background: #f4ebd8;
+  color: #996c1e;
+
+  font-family: var(--font-main);
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+
+  z-index: 2;
+  pointer-events: none;
+}
+
+@media screen and (min-width: 768px) {
+  .imageDescription {
+    font-size: 16px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .imageDescription {
+    font-size: 18px;
+  }
+}
