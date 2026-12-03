@@ -8,6 +8,8 @@ import Priests from "@/components/history/Priests/Priests";
 import { priestsData } from "@/data/history/priests";
 import ChurchWardens from "@/components/history/ChurchWardens/ChurchWardens";
 import { wardensData } from "@/data/history/wardens";
+import Renovation from "@/components/history/Renovation/Renovation";
+import Consecration from "@/components/history/Consecration/Consecration";
 
 export default function HistoryPage() {
   return (
@@ -21,6 +23,8 @@ export default function HistoryPage() {
       <Priests data={priestsData} />
       <Quote {...historyData.thirdQuote} variant="history" />
       <ChurchWardens data={wardensData} />
+      <Renovation data={historyData.renovation} />
+      <Consecration data={historyData.consecration} />
     </main>
   );
 }

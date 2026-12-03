@@ -56,4 +56,18 @@ export const historyData: HistoryPageData = {
     text: "Пасіть Боже стадо, що у вас, доглядаючи його не з примусу, а добровільно, як Бог бажає.",
     source: "1 Петра 5:2",
   },
+  renovation: {
+    title: "Відродження храму",
+    subtitle: "Новий етап в історії парафії",
+    heading: "Капітальне оновлення",
+    beforeImage: "/images/history/renovation-before.webp",
+    afterImage: "/images/history/renovation-after.webp",
+    text: "У другій половині 2023 року храм пройшов масштабне оновлення, зберігши свою історичну спадщину.",
+  },
+
+  consecration: {
+    title: "Велике освячення",
+    dateSvg: "/icons/sprite.svg#icon-2024",
+    text: "Велике освячення храму та престолу звершили митрополит Антоній і архієпископ Даниїл у співслужінні численного духовенства.",
+  },
 };

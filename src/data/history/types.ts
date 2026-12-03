@@ -36,6 +36,21 @@ export type HistoryPageData = {
   secondQuote: HistoryQuote;
 
   thirdQuote: HistoryQuote;
+
+  renovation: {
+    title: string;
+    subtitle: string;
+    heading: string;
+    beforeImage: string;
+    afterImage: string;
+    text: string;
+  };
+
+  consecration: {
+    title: string;
+    dateSvg: string;
+    text: string;
+  };
 };
 
 export type PriestData = {
