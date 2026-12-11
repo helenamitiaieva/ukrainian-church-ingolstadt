@@ -31,7 +31,7 @@ export default function Gallery({
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
 
   return (
-    <div className={styles.gallery}>
+    <div className={styles.gallery} data-scroll-reveal>
       <button
         type="button"
         className={`${styles.navButton} ${styles.prevButton}`}

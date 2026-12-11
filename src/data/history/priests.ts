@@ -14,17 +14,17 @@ export const priestsData: PriestsSectionData = {
     },
     {
       name: "Юрій Сікорський",
-      years: "1951–1952", //check history
+      years: "1951–1952", 
       text: "Очолював парафію у перші роки її становлення.",
     },
     {
       name: "Федір Димар",
-      years: "1951–1952", //check history
+      years: "1952–1953", 
       text: "Продовжив пастирське служіння українській громаді в Інгольштадті.",
     },
     {
       name: "Демид Бурко",
-      years: "1951–1952", //check history
+      years: "1953–1955",
       text: "Перший настоятель парафії. Заклав основи церковного життя української громади в Інгольштадті.",
       image: "/images/history/priests/demid.webp",
     },

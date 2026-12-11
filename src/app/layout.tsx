@@ -3,6 +3,7 @@ import { Montserrat, Viaoda_Libre } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/common/Header/Header";
 import Footer from "@/components/common/Footer/Footer";
+import ScrollAnimation from "@/components/common/animation/ScrollAnimation";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -31,6 +32,7 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
+        <ScrollAnimation />
       </body>
     </html>
   );
