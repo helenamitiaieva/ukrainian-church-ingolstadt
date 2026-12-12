@@ -1,8 +1,7 @@
 .clergy {
   position: relative;
   overflow: hidden;
-
-  background: var(--color-white);
+  background: var(--color-milky);
 }
 
 .content {

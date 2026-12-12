@@ -1,3 +1,6 @@
+body {
+  background: var(--color-milky);
+}
 .page {
   min-height: 100vh;
   display: flex;

@@ -72,8 +72,7 @@ body {
 
   min-height: 100vh;
   overflow-x: hidden;
-
-  background: var(--color-white);
+  background: var(--color-milky);
   color: var(--color-text);
 
   font-family: var(--font-main);
@@ -131,7 +130,6 @@ h1 {
 p {
   font-family: var(--font-montserrat);
 }
-
 /* Global Scroll Animation */
 
 .scroll-reveal:not(.scroll-visible) {
@@ -149,14 +147,13 @@ p {
   }
 
   to {
-    opacity: 1;
     translate: 0 0;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .scroll-reveal:not(.scroll-visible) {
-    opacity: 1;
+    opacity: unset;
   }
 
   .scroll-reveal.scroll-visible {

@@ -11,8 +11,6 @@
   flex-direction: column;
   gap: 8px;
 
-  margin-bottom: 24px;
-
   text-align: center;
 }
 
@@ -47,7 +45,6 @@
 
 .textCard,
 .accentCard {
-  border-radius: 12px;
   display: flex;
 
   flex-direction: column;
@@ -56,13 +53,12 @@
 
   align-items: center;
 
-  padding: 0 24px;
+  padding: 24px 24px;
 }
 
 @media screen and (min-width: 768px) {
   .heading {
     gap: 10px;
-    margin-bottom: 32px;
   }
 
   .title {
